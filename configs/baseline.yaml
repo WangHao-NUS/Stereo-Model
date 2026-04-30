@@ -1,0 +1,24 @@
+project_name: stereo_depth_project
+seed: 42
+
+data:
+  image_height: 128
+  image_width: 416
+  max_disparity: 64
+
+model:
+  name: stereo_depth_net_v0
+  in_channels: 3
+  base_channels: 32
+  max_disparity: 64
+  use_attention: true
+  predict_confidence: true
+
+training:
+  batch_size: 2
+  epochs: 10
+  learning_rate: 0.0001
+  weight_decay: 0.00001
+  num_workers: 2
+  device: cuda
+

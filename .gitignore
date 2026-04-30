@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Training artifacts
+checkpoints/*
+outputs/*
+experiments/*
+!checkpoints/.gitkeep
+!outputs/.gitkeep
+!experiments/.gitkeep
+
+# Large datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Keep the tiny smoke-test sample dataset.
+!data/mini_kitti/**
+
